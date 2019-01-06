@@ -8,6 +8,6 @@ The v1.0.0 as released at the beginning of 2019 is organized as follow :
 
 A compiled version of the application is ready for you, it remains to you to download, run and load database.csv file into the application.
 
-
+[fpgrowthv1.0.0](https://github.com/LovaTahina/fpgrowth/blob/master/applications/fpgrowthv1.0.png)
 
 Enjoy!
